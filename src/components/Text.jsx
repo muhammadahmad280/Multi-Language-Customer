@@ -16,26 +16,26 @@ const Text = () => {
           </p>
 
           {/* Heading */}
-          <h1 className="text-5xl lg:text-4xl font-bold leading-tight">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
             Smart AI Customer Support For Modern Businesses
           </h1>
 
           {/* Paragraph */}
-          <p className="text-gray-400 mt-8 text-lg leading-8 max-w-xl">
+          <p className="text-gray-400 mt-6 md:mt-8 text-base md:text-lg leading-8 max-w-xl">
             Empower your team with a sentiment-feeling AI agent that handles
             tracking, cancellations, and complex reordering in seconds.
           </p>
 
           {/* Buttons */}
-          <div className="flex gap-5 mt-10">
+          <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 mt-8 md:mt-10">
 
-            <Link to="/contact">
-              <button className="bg-blue-500 hover:bg-blue-600 px-8 py-4 rounded-xl font-semibold transition cursor-pointer">
+            <Link to="/contact" className="w-full sm:w-auto">
+              <button className="w-full bg-blue-500 hover:bg-blue-600 px-8 py-4 rounded-xl font-semibold transition cursor-pointer">
                 Get Started Free
               </button>
             </Link>
 
-            <button className="border border-gray-700 hover:border-blue-400 px-8 py-4 rounded-xl transition">
+            <button className="w-full sm:w-auto border border-gray-700 hover:border-blue-400 px-8 py-4 rounded-xl transition">
               Watch Demo
             </button>
 
